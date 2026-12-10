@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:36:47.556Z",
+  "updatedAt": "2026-12-10T11:57:55.659Z",
   "tools": {
     "adobe-firefly": {
       "apiCalls": 0,
@@ -7,7 +7,7 @@
       "searchScore": 42,
       "searchRank": 21,
       "communityScore": 0,
-      "communityRank": 5,
+      "communityRank": 3,
       "isFree": false
     },
     "amazon-q": {
@@ -16,7 +16,7 @@
       "searchScore": 22,
       "searchRank": 53,
       "communityScore": 0,
-      "communityRank": 6,
+      "communityRank": 4,
       "isFree": false
     },
     "baichuan": {
@@ -25,7 +25,7 @@
       "searchScore": 30,
       "searchRank": 40,
       "communityScore": 0,
-      "communityRank": 7,
+      "communityRank": 5,
       "isFree": false
     },
     "canva-ai": {
@@ -34,7 +34,7 @@
       "searchScore": 50,
       "searchRank": 16,
       "communityScore": 0,
-      "communityRank": 8,
+      "communityRank": 6,
       "isFree": false
     },
     "capcut": {
@@ -43,7 +43,7 @@
       "searchScore": 55,
       "searchRank": 12,
       "communityScore": 0,
-      "communityRank": 9,
+      "communityRank": 7,
       "isFree": true
     },
     "chatglm": {
@@ -51,8 +51,8 @@
       "apiCallsRank": 11,
       "searchScore": 33,
       "searchRank": 35,
-      "communityScore": 100,
-      "communityRank": 1,
+      "communityScore": 0,
+      "communityRank": 8,
       "isFree": false
     },
     "chatgpt": {
@@ -61,7 +61,7 @@
       "searchScore": 100,
       "searchRank": 1,
       "communityScore": 0,
-      "communityRank": 10,
+      "communityRank": 9,
       "isFree": false
     },
     "claude": {
@@ -70,7 +70,7 @@
       "searchScore": 72,
       "searchRank": 4,
       "communityScore": 0,
-      "communityRank": 11,
+      "communityRank": 10,
       "isFree": false
     },
     "codeium": {
@@ -78,8 +78,8 @@
       "apiCallsRank": 12,
       "searchScore": 32,
       "searchRank": 36,
-      "communityScore": 13,
-      "communityRank": 3,
+      "communityScore": 0,
+      "communityRank": 11,
       "isFree": true
     },
     "cody": {
@@ -114,8 +114,8 @@
       "apiCallsRank": 16,
       "searchScore": 58,
       "searchRank": 10,
-      "communityScore": 82,
-      "communityRank": 2,
+      "communityScore": 100,
+      "communityRank": 1,
       "isFree": false
     },
     "d-id": {
@@ -475,7 +475,7 @@
       "searchScore": 35,
       "searchRank": 33,
       "communityScore": 4,
-      "communityRank": 4,
+      "communityRank": 2,
       "isFree": false
     },
     "tome": {
