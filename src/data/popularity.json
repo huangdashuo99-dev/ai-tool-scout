@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:32:25.683Z",
+  "updatedAt": "2026-12-17T03:50:03.598Z",
   "tools": {
     "adobe-firefly": {
       "apiCalls": 0,
@@ -474,7 +474,7 @@
       "apiCallsRank": 53,
       "searchScore": 35,
       "searchRank": 33,
-      "communityScore": 4,
+      "communityScore": 3,
       "communityRank": 4,
       "isFree": false
     },
